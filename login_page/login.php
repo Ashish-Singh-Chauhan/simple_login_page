@@ -45,8 +45,5 @@ if (isset($_POST['submit'])) {
     echo "<br>❌ error while inserting";
   }
 }
-
-
 ?>
-
 </html>
